@@ -11,7 +11,8 @@
         "eeveelutiontaurs:large_stance",
         "origins:aquatic",
         "eeveelutiontaurs:moist_skin",
-        "eeveelutiontaurs:aqueous"
+        "eeveelutiontaurs:aqueous",
+		"eeveelutiontaurs:water_vision"
     ],
     "icon": {
         "item": "minecraft:cyan_wool"

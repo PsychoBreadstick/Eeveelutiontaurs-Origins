@@ -7,10 +7,6 @@
         "actions": [
             {
                 "type": "origins:execute_command",
-                "command": "power grant @s origins:water_vision"
-            },
-            {
-                "type": "origins:execute_command",
                 "command": "power grant @s origins:aqua_affinity"
             },
             {
@@ -23,10 +19,6 @@
     "entity_action_gained": {
         "type": "origins:and",
         "actions": [
-            {
-                "type": "origins:execute_command",
-                "command": "power grant @s origins:water_vision"
-            },
             {
                 "type": "origins:execute_command",
                 "command": "power grant @s origins:aqua_affinity"
@@ -42,10 +34,6 @@
         "actions": [
             {
                 "type": "origins:execute_command",
-                "command": "power remove @s origins:water_vision"
-            },
-            {
-                "type": "origins:execute_command",
                 "command": "power remove @s origins:aqua_affinity"
             },
             {
@@ -57,10 +45,6 @@
     "entity_action_added": {
         "type": "origins:and",
         "actions": [
-            {
-                "type": "origins:execute_command",
-                "command": "power grant @s origins:water_vision"
-            },
             {
                 "type": "origins:execute_command",
                 "command": "power grant @s origins:aqua_affinity"
@@ -76,10 +60,6 @@
         "actions": [
             {
                 "type": "origins:execute_command",
-                "command": "power remove @s origins:water_vision"
-            },
-            {
-                "type": "origins:execute_command",
                 "command": "power remove @s origins:aqua_affinity"
             },
             {
@@ -91,10 +71,6 @@
     "entity_action_respawned": {
         "type": "origins:and",
         "actions": [
-            {
-                "type": "origins:execute_command",
-                "command": "power grant @s origins:water_vision"
-            },
             {
                 "type": "origins:execute_command",
                 "command": "power grant @s origins:aqua_affinity"

@@ -32,6 +32,6 @@
         "bar_index": 4
     },
     "key": {
-        "key": "key.origins.secondary_active"
+        "key": "key.origins.primary_active"
     }
 }
